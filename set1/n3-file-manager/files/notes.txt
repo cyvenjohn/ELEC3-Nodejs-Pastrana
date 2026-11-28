@@ -1,0 +1,2 @@
+Today I learned about Node.js.
+I can now append text to a file.

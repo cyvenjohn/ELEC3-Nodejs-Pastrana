@@ -1,0 +1,19 @@
+{
+  "name": "n1-setup",
+  "version": "1.0.0",
+  "description": "A simple Node.js project that displays my name.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js",
+    "check-version": "semver 1.0.0"
+  },
+  "author": "Cyven John Pastrana",
+  "license": "ISC",
+  "dependencies": {
+    "colors": "^1.4.0"
+  },
+  "devDependencies": {
+    "semver": "^7.8.5"
+  }
+}
