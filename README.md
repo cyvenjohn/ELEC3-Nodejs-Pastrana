@@ -1,1 +1,47 @@
-# ELEC 3 - Node.js
+# ELEC 3 – Node.js
+
+**Name:** Cyven John J. Pastrana  
+**Section:** IV-BSIT A  
+**Assignment:** Set 1 – Node.js Activities
+
+## Activities
+
+| Activity | Description |
+|---|---|
+| [N1 – Project Setup and Package Management](set1/n1-setup/) | Sets up a Node.js project with npm and runs it using a start script. |
+| [N2 – Modular Calculator](set1/n2-calculator/) | Uses separate modules to calculate and format results for five operations. |
+| [N3 – File Manager](set1/n3-file-manager/) | Creates, reads, updates, deletes, and lists text files from the command line. |
+
+## How to Run
+
+Open CMD in the `ELEC3-Nodejs-Pastrana` folder.
+
+### N1 – Project Setup
+
+Install the dependencies, then run the start script.
+
+    npm --prefix set1/n1-setup install
+    npm --prefix set1/n1-setup start
+
+![N1 output from npm start](set1/n1-setup/screenshots/npm-start.png)
+
+### N2 – Modular Calculator
+
+Enter an operation followed by its numbers. For example, this command adds 12 and 8.
+
+    node set1/n2-calculator/index.js add 12 8
+
+Available operations: `add`, `subtract`, `multiply`, `divide`, and `average`.
+
+![N2 calculator operations and error messages](set1/n2-calculator/screenshots/output-operation.png)
+
+### N3 – File Manager
+
+List the sample files, then read the contents of `notes.txt`.
+
+    node set1/n3-file-manager/index.js list
+    node set1/n3-file-manager/index.js read notes.txt
+
+Available commands: `create`, `read`, `update`, `delete`, and `list`.
+
+![N3 file list output](set1/n3-file-manager/screenshots/list-file.png)
