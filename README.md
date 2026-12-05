@@ -2,7 +2,7 @@
 
 **Name:** Cyven John J. Pastrana  
 **Section:** IV-BSIT A  
-**Assignment:** Set 1 – Node.js Activities
+**Assignment:**  Set 1 and Set 2 – Node.js Activities
 
 ## Activities
 
@@ -11,6 +11,7 @@
 | [N1 – Project Setup and Package Management](set1/n1-setup/) | Sets up a Node.js project with npm and runs it using a start script. |
 | [N2 – Modular Calculator](set1/n2-calculator/) | Uses separate modules to calculate and format results for five operations. |
 | [N3 – File Manager](set1/n3-file-manager/) | Creates, reads, updates, deletes, and lists text files from the command line. |
+| [N4 – Basic HTTP Server](set2/n4-server/) | Uses the built-in HTTP module to serve three pages on port 8000 and return 404 for unknown URLs. |
 
 ## How to Run
 
@@ -45,3 +46,11 @@ List the sample files, then read the contents of `notes.txt`.
 Available commands: `create`, `read`, `update`, `delete`, and `list`.
 
 ![N3 file list output](set1/n3-file-manager/screenshots/list-file.png)
+
+### N4 – Basic HTTP Server
+
+A Node.js HTTP server that serves Home, About, and Contact pages and returns 404 for unknown URLs.
+
+Run from the repository root: `node set2/n4-server/server.js`
+
+![N4 home page](set2/n4-server/screenshots/home.png)
