@@ -13,6 +13,7 @@
 | [N3 – File Manager](set1/n3-file-manager/) | Creates, reads, updates, deletes, and lists text files from the command line. |
 | [N4 – Basic HTTP Server](set2/n4-server/) | Uses the built-in HTTP module to serve three pages on port 8000 and return 404 for unknown URLs. |
 | [N5 – REST-style API](set2/n5-api/) | Uses GET, POST, PUT, and DELETE to manage student records stored in an array. |
+| [N6 – Middleware and API Testing](set2/n6-middleware/) | Logs each API request and sets the JSON response header through middleware. |
 
 ## How to Run
 
@@ -62,3 +63,10 @@ Run `node set2/n5-api/server.js` from the repository root.
 Open `http://localhost:8001/api/students` to view all students.
 
 ![N5 GET request showing all students](set2/n5-api/screenshots/get-all.png)
+
+### N6 – Middleware and API Testing
+
+Run `node set2/n6-middleware/server.js` from the repository root.
+Use Postman to test the student endpoints at `http://localhost:8002/api/students`.
+
+![N6 terminal showing the request logger](set2/n6-middleware/screenshots/06-logger.png)
