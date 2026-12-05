@@ -12,6 +12,7 @@
 | [N2 – Modular Calculator](set1/n2-calculator/) | Uses separate modules to calculate and format results for five operations. |
 | [N3 – File Manager](set1/n3-file-manager/) | Creates, reads, updates, deletes, and lists text files from the command line. |
 | [N4 – Basic HTTP Server](set2/n4-server/) | Uses the built-in HTTP module to serve three pages on port 8000 and return 404 for unknown URLs. |
+| [N5 – REST-style API](set2/n5-api/) | Uses GET, POST, PUT, and DELETE to manage student records stored in an array. |
 
 ## How to Run
 
@@ -54,3 +55,10 @@ A Node.js HTTP server that serves Home, About, and Contact pages and returns 404
 Run from the repository root: `node set2/n4-server/server.js`
 
 ![N4 home page](set2/n4-server/screenshots/home.png)
+
+### N5 – REST-style API
+
+Run `node set2/n5-api/server.js` from the repository root.
+Open `http://localhost:8001/api/students` to view all students.
+
+![N5 GET request showing all students](set2/n5-api/screenshots/get-all.png)
